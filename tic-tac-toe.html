@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Tic-Tac-Toe</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+		<link rel="stylesheet" href="./tic-tac-toe.css" />
+	</head>
+	<body>
+		<div class="app-container">
+			<header class="header" role="banner">
+				<h1>Tic‑Tac‑Toe</h1>
+				<p class="subtitle">Play with a friend, or challenge the AI</p>
+			</header>
+
+			<main class="main" role="main">
+				<section class="controls" aria-label="Game controls">
+					<div class="control-group">
+						<label for="mode">Mode</label>
+						<select id="mode" class="select">
+							<option value="pvp">Player vs Player</option>
+							<option value="ai" selected>Player vs AI</option>
+						</select>
+					</div>
+					<div class="control-group">
+						<label for="aiDifficulty">AI</label>
+						<select id="aiDifficulty" class="select">
+							<option value="easy">Easy</option>
+							<option value="hard" selected>Unbeatable</option>
+						</select>
+					</div>
+					<div class="control-actions">
+						<button id="resetBtn" class="btn btn-reset" aria-label="Reset game">Reset</button>
+					</div>
+				</section>
+
+				<section class="status" aria-live="polite">
+					<div id="statusText">X's turn</div>
+				</section>
+
+				<section class="board" role="grid" aria-label="Tic‑Tac‑Toe board">
+					<button class="cell" data-index="0" role="gridcell" aria-label="Cell 1"></button>
+					<button class="cell" data-index="1" role="gridcell" aria-label="Cell 2"></button>
+					<button class="cell" data-index="2" role="gridcell" aria-label="Cell 3"></button>
+					<button class="cell" data-index="3" role="gridcell" aria-label="Cell 4"></button>
+					<button class="cell" data-index="4" role="gridcell" aria-label="Cell 5"></button>
+					<button class="cell" data-index="5" role="gridcell" aria-label="Cell 6"></button>
+					<button class="cell" data-index="6" role="gridcell" aria-label="Cell 7"></button>
+					<button class="cell" data-index="7" role="gridcell" aria-label="Cell 8"></button>
+					<button class="cell" data-index="8" role="gridcell" aria-label="Cell 9"></button>
+				</section>
+			</main>
+
+			<footer class="footer">
+				<p>© <span id="year"></span> Tic‑Tac‑Toe</p>
+			</footer>
+		</div>
+
+		<script src="./tic-tac-toe.js" defer></script>
+	</body>
+</html> 
